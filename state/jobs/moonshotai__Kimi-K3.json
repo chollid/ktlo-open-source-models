@@ -282,20 +282,20 @@
     },
     "model-00016-of-000096.safetensors": {
       "attempts": 1,
-      "last_error": "SHA256 mismatch: streamed bytes differ from HF metadata",
+      "last_error": null,
       "lfs": true,
       "sha256": "5a63e63ced659c1996b02ccabdea977546a39ecce025af1e54552de3bfc0489e",
       "size": 16567507176,
-      "uploaded": false,
+      "uploaded": true,
       "verified": false
     },
     "model-00017-of-000096.safetensors": {
       "attempts": 1,
-      "last_error": "SHA256 mismatch: streamed bytes differ from HF metadata",
+      "last_error": null,
       "lfs": true,
       "sha256": "622bfa605205f4ef65e44dac07246bea79e18123ae8b84ab33eec89b6364c3a9",
       "size": 16990916912,
-      "uploaded": false,
+      "uploaded": true,
       "verified": false
     },
     "model-00018-of-000096.safetensors": {
@@ -345,11 +345,11 @@
     },
     "model-00023-of-000096.safetensors": {
       "attempts": 1,
-      "last_error": "SHA256 mismatch: streamed bytes differ from HF metadata",
+      "last_error": null,
       "lfs": true,
       "sha256": "c291f2ec15788cb24cdf791c6d68dbf8803b26d01415cff3fab367cba581a169",
       "size": 16990916912,
-      "uploaded": false,
+      "uploaded": true,
       "verified": false
     },
     "model-00024-of-000096.safetensors": {
@@ -885,11 +885,11 @@
     },
     "model-00083-of-000096.safetensors": {
       "attempts": 1,
-      "last_error": "SHA256 mismatch: streamed bytes differ from HF metadata",
+      "last_error": null,
       "lfs": true,
       "sha256": "6ceebf8ce621712dd3185943224ca83a45f5bc310c272df7dee4b69e3dfc87fe",
       "size": 16990916912,
-      "uploaded": false,
+      "uploaded": true,
       "verified": false
     },
     "model-00084-of-000096.safetensors": {
@@ -1077,8 +1077,8 @@
   "repo_id": "moonshotai/Kimi-K3",
   "revision": "0352df43ab9ad7b90c37b473adbcdda2d4a7a66b",
   "safe_name": "moonshotai__Kimi-K3",
-  "status": "uploading",
+  "status": "verifying",
   "total_bytes": 1560998988484,
   "total_files": 119,
-  "updated_utc": "2026-12-02T05:37:22Z"
+  "updated_utc": "2026-12-02T05:40:25Z"
 }
