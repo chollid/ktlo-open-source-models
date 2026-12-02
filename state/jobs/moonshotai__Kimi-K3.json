@@ -12,11 +12,11 @@
     },
     ".eval_results/deep-swe.yaml": {
       "attempts": 1,
-      "last_error": "rclone rcat exited 1",
+      "last_error": null,
       "lfs": false,
       "sha256": null,
       "size": 156,
-      "uploaded": false,
+      "uploaded": true,
       "verified": false
     },
     ".eval_results/gpqa.yaml": {
@@ -1080,5 +1080,5 @@
   "status": "uploading",
   "total_bytes": 1560998988484,
   "total_files": 119,
-  "updated_utc": "2026-12-02T01:09:37Z"
+  "updated_utc": "2026-12-02T05:37:22Z"
 }
